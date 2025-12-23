@@ -1,4 +1,1 @@
-package PACKAGE_NAME;
-
-public record ResultadoConversion() {
-}
+public record ResultadoConversion(String base_code, String target_code, double conversion_rate, double conversion_result) { }
